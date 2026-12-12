@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "759673656457",
+    "project_id": "loginsignup-18dde",
+    "storage_bucket": "loginsignup-18dde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:759673656457:android:6e531109bfdc74f462e258",
+        "android_client_info": {
+          "package_name": "com.example.siguploginapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLHifj2tqJKh7Iw0huJYEC8qef5LAur2k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
